@@ -171,24 +171,4 @@
    });
  }
 
- // ---- Mittesten ----
- var testMail = document.getElementById("test-mail");
-  var testEintragen = document.getElementById("test-eintragen");
-  var testForm = document.getElementById("test-form");
-  var testDanke = document.getElementById("test-danke");
-
- if (testEintragen) {
-   testEintragen.addEventListener("click", function () {
-     if (testMail && testMail.value.includes("@")) {
-       openMailto("umzu – Mittesten-Anmeldung", "E-Mail für die Testeinladung: " + testMail.value.trim());
-       testForm.style.display = "none";
-       testDanke.style.display = "inline-block";
-     }
-   });
- }
-  if (testMail) {
-    testMail.addEventListener("keydown", function (e) {
-      if (e.key === "Enter") testEintragen.click();
-    });
-  }
 })();
